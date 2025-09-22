@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CRUD med Fetch — Users</title>
+  <link rel="stylesheet" href="stylechat.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CRUD: Users (JSONPlaceholder)</h1>
+
+    <div id="messages" aria-live="polite"></div>
+
+    <form id="userForm" class="card">
+      <h2 id="formTitle">Opret bruger</h2>
+
+      <label>
+        Navn
+        <input id="name" name="name" required />
+      </label>
+
+      <label>
+        Brugernavn
+        <input id="username" name="username" />
+      </label>
+
+      <label>
+        Email
+        <input id="email" name="email" type="email" required />
+      </label>
+
+      <label>
+        Telefon
+        <input id="phone" name="phone" />
+      </label>
+
+      <label>
+        Website
+        <input id="website" name="website" />
+      </label>
+
+      <label>
+        Firma (navn)
+        <input id="companyName" name="companyName" />
+      </label>
+
+      <div class="form-actions">
+        <button id="submitBtn" type="submit">Opret bruger</button>
+        <button id="cancelEditBtn" type="button" class="hidden">Annuller</button>
+      </div>
+    </form>
+
+    <table id="usersTable" class="users-table" aria-describedby="tableDesc">
+      <!-- Tabel indhold rendereres fra JS -->
+    </table>
+    <p id="tableDesc" class="sr-only">Liste over brugere fra JSONPlaceholder. Hver række har rediger og slet knapper.</p>
+  </div>
+
+  <script src="appchat.js" defer></script>
+</body>
+</html>
